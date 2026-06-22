@@ -1,0 +1,11 @@
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+data_check/**/*.csv filter=lfs diff=lfs merge=lfs -text
+outputs/processed/*.csv filter=lfs diff=lfs merge=lfs -text
+outputs/features/*.npz filter=lfs diff=lfs merge=lfs -text
+*.pdf filter=lfs diff=lfs merge=lfs -text
+*.docx filter=lfs diff=lfs merge=lfs -text
+docs/literature/*.zip filter=lfs diff=lfs merge=lfs -text
+data_check/**/*.png filter=lfs diff=lfs merge=lfs -text
+data_check/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+# Delivery figures kept as normal (non-LFS) blobs (small PNGs; LFS budget exhausted)
+outputs/figures/delivery/*.png !filter !diff !merge

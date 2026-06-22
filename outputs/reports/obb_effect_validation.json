@@ -1,0 +1,137 @@
+{
+  "xamn6": {
+    "windows": 324,
+    "label_distribution": {
+      "畅通": 86,
+      "缓行": 80,
+      "拥挤": 77,
+      "堵塞": 81
+    },
+    "spatial_effect": {
+      "occupancy_reduction_mean": 7.993827160493824e-09,
+      "hfgo_occupancy_reduction_mean": 0.00016989641975308638,
+      "hfgo_lgar_005_mean": 0.07846849533950617,
+      "hfgo_local_diff_mean": 0.0010870600000000002,
+      "hfgo_local_diff_max_mean": 0.010410834691358024
+    },
+    "method1_vd": {
+      "accuracy": 0.8641975308641975,
+      "precision_macro": 0.8647127329192547,
+      "recall_macro": 0.8614832535885166,
+      "f1_macro": 0.8612466124661247,
+      "f1_weighted": 0.8626852688279968
+    },
+    "method3_vdrf": {
+      "accuracy": 0.9135802469135802,
+      "precision_macro": 0.9203604366647845,
+      "recall_macro": 0.9110047846889953,
+      "f1_macro": 0.9118193618910979,
+      "f1_weighted": 0.9127143540342967
+    },
+    "method4_ours": {
+      "accuracy": 0.9012345679012346,
+      "precision_macro": 0.9037472943722944,
+      "recall_macro": 0.8985047846889953,
+      "f1_macro": 0.898915109280963,
+      "f1_weighted": 0.9008044048694455
+    },
+    "reference_minus_baseline": {
+      "accuracy_point": 0.04938271604938271,
+      "f1_macro_point": 0.05057274942497325
+    },
+    "ours_minus_reference": {
+      "accuracy_point": -0.012345679012345623,
+      "f1_macro_point": -0.012904252610134948
+    }
+  },
+  "xamn5": {
+    "windows": 261,
+    "label_distribution": {
+      "畅通": 66,
+      "缓行": 53,
+      "拥挤": 64,
+      "堵塞": 78
+    },
+    "spatial_effect": {
+      "occupancy_reduction_mean": 0.048466225095785444,
+      "hfgo_occupancy_reduction_mean": 0.0005555644444444444,
+      "hfgo_lgar_005_mean": 0.007211003065134099,
+      "hfgo_local_diff_mean": 7.039980842911877e-05,
+      "hfgo_local_diff_max_mean": 0.0016308671264367814
+    },
+    "method1_vd": {
+      "accuracy": 0.7076923076923077,
+      "precision_macro": 0.6976440226440226,
+      "recall_macro": 0.7012019230769231,
+      "f1_macro": 0.6922729483705092,
+      "f1_weighted": 0.697699951358488
+    },
+    "method3_vdrf": {
+      "accuracy": 0.8769230769230769,
+      "precision_macro": 0.8740384615384615,
+      "recall_macro": 0.8740384615384615,
+      "f1_macro": 0.8740384615384615,
+      "f1_weighted": 0.8769230769230769
+    },
+    "method4_ours": {
+      "accuracy": 0.8615384615384616,
+      "precision_macro": 0.8598550250059538,
+      "recall_macro": 0.8615384615384616,
+      "f1_macro": 0.8603583916083916,
+      "f1_weighted": 0.8617177694100772
+    },
+    "reference_minus_baseline": {
+      "accuracy_point": 0.16923076923076918,
+      "f1_macro_point": 0.1817655131679523
+    },
+    "ours_minus_reference": {
+      "accuracy_point": -0.01538461538461533,
+      "f1_macro_point": -0.013680069930069982
+    }
+  },
+  "pkdd8": {
+    "windows": 1059,
+    "label_distribution": {
+      "畅通": 280,
+      "缓行": 267,
+      "拥挤": 260,
+      "堵塞": 252
+    },
+    "spatial_effect": {
+      "occupancy_reduction_mean": 6.620396600566571e-08,
+      "hfgo_occupancy_reduction_mean": 0.002605505099150142,
+      "hfgo_lgar_005_mean": 0.011519438045325778,
+      "hfgo_local_diff_mean": 1.7031888574126534e-05,
+      "hfgo_local_diff_max_mean": 0.0006996215014164306
+    },
+    "method1_vd": {
+      "accuracy": 0.8867924528301887,
+      "precision_macro": 0.8910685871677896,
+      "recall_macro": 0.8863275199096095,
+      "f1_macro": 0.8877003949306845,
+      "f1_weighted": 0.8883776136199878
+    },
+    "method3_vdrf": {
+      "accuracy": 0.8943396226415095,
+      "precision_macro": 0.8991562897797369,
+      "recall_macro": 0.8929965556831229,
+      "f1_macro": 0.8947003890593227,
+      "f1_weighted": 0.8960265162679489
+    },
+    "method4_ours": {
+      "accuracy": 0.8943396226415095,
+      "precision_macro": 0.8992498572762514,
+      "recall_macro": 0.8941346381644889,
+      "f1_macro": 0.8953623893954468,
+      "f1_weighted": 0.8953820076421423
+    },
+    "reference_minus_baseline": {
+      "accuracy_point": 0.007547169811320753,
+      "f1_macro_point": 0.006999994128638165
+    },
+    "ours_minus_reference": {
+      "accuracy_point": 0.0,
+      "f1_macro_point": 0.0006620003361240689
+    }
+  }
+}

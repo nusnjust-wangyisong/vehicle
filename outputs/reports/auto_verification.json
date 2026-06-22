@@ -1,0 +1,120 @@
+{
+  "obb_geometry": {
+    "xamn6": {
+      "sample_rows": 200000,
+      "valid_size_rate": 1.0,
+      "valid_obb_area_rate": 1.0,
+      "high_theta_conf_rate": 0.998405,
+      "center_x_min": 65.35049438476562,
+      "center_x_max": 1863.8780517578125,
+      "center_y_min": 262.0,
+      "center_y_max": 845.5
+    },
+    "pkdd8": {
+      "sample_rows": 200000,
+      "valid_size_rate": 1.0,
+      "valid_obb_area_rate": 1.0,
+      "high_theta_conf_rate": 0.972635,
+      "center_x_min": 118.541748046875,
+      "center_x_max": 1860.9200439453125,
+      "center_y_min": 394.5,
+      "center_y_max": 691.0
+    }
+  },
+  "xamn6_state_stats": {
+    "畅通": {
+      "count": 82,
+      "mean_speed_kmh": 27.76451279268293,
+      "density_veh_per_m": 0.4269164146341464,
+      "obb_occupancy": 0.054220922317073164,
+      "mean_headway_s": 2.121411048780488,
+      "mean_space_gap_m": 14.291270573170737,
+      "acceleration_interference": 1.8162456829268294,
+      "mgti": 2.361778736114502
+    },
+    "缓行": {
+      "count": 81,
+      "mean_speed_kmh": 22.862736308641974,
+      "density_veh_per_m": 0.4498236172839506,
+      "obb_occupancy": 0.059980346049382724,
+      "mean_headway_s": 2.379294049382716,
+      "mean_space_gap_m": 12.599128703703704,
+      "acceleration_interference": 1.2808807777777778,
+      "mgti": 3.399599313735962
+    },
+    "拥挤": {
+      "count": 80,
+      "mean_speed_kmh": 18.268547662499998,
+      "density_veh_per_m": 0.4282142875,
+      "obb_occupancy": 0.059367546625,
+      "mean_headway_s": 2.6579706375,
+      "mean_space_gap_m": 10.5876998125,
+      "acceleration_interference": 1.4952396000000001,
+      "mgti": 3.9508843421936035
+    },
+    "堵塞": {
+      "count": 81,
+      "mean_speed_kmh": 16.281378888888888,
+      "density_veh_per_m": 0.5835978888888889,
+      "obb_occupancy": 0.08443539259259258,
+      "mean_headway_s": 4.4576241851851846,
+      "mean_space_gap_m": 10.524941864197531,
+      "acceleration_interference": 1.5026261481481482,
+      "mgti": 7.902682304382324
+    }
+  },
+  "xamn6_monotonic_checks": {
+    "speed_generally_decreases": true,
+    "worst_speed_lower_than_free": true,
+    "worst_density_is_highest": true,
+    "worst_occupancy_is_highest": true
+  },
+  "mgti_composite_check": {
+    "by_state": {
+      "畅通": {
+        "mean_mgti_composite": 2.361778736114502,
+        "count": 82
+      },
+      "缓行": {
+        "mean_mgti_composite": 3.399599313735962,
+        "count": 81
+      },
+      "拥挤": {
+        "mean_mgti_composite": 3.9508843421936035,
+        "count": 80
+      },
+      "堵塞": {
+        "mean_mgti_composite": 7.902682304382324,
+        "count": 81
+      }
+    },
+    "monotonically_increases": true
+  },
+  "deterioration_label_check": {
+    "horizon_3s": {
+      "positive_count": 40,
+      "negative_count": 281,
+      "positive_rate": 0.12461059190031153,
+      "sufficient": true
+    },
+    "horizon_5s": {
+      "positive_count": 41,
+      "negative_count": 278,
+      "positive_rate": 0.12852664576802508,
+      "sufficient": true
+    },
+    "horizon_8s": {
+      "positive_count": 37,
+      "negative_count": 279,
+      "positive_rate": 0.11708860759493671,
+      "sufficient": true
+    }
+  },
+  "pkdd_predicted_distribution": {
+    "畅通": 1059,
+    "缓行": 0,
+    "拥挤": 0,
+    "堵塞": 0
+  },
+  "conclusion": "自动核验结果显示，OBB 几何合法率较高，XAM-N-6 的 4 类状态分组已完成速度、密度和占有率的物理单调性检查。MGTI 复合指标单调性通过。PKDD 泛化结果主要用于自由流迁移检查。"
+}

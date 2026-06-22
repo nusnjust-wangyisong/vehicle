@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+.env
+.env.*
+.venv/
+venv/
+
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json
+
+outputs/logs/
+outputs/models/
+deliverables/hbb_to_obb_minimal/outputs/
+data/long_horizon/
+
+# Regenerable intermediate artifacts (rebuild via scripts/01-02)
+outputs/processed/
+outputs/features/
